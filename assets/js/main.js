@@ -46,7 +46,17 @@ function(){
 
     loadComponent(
         "footer",
-        "components/footer.html"
+        "components/footer.html",
+        function(){
+
+            // fills the © year in the footer (it was always blank before)
+            const year = document.getElementById("year");
+
+            if(year){
+                year.textContent = new Date().getFullYear();
+            }
+
+        }
     );
 
 

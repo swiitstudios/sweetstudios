@@ -258,3 +258,25 @@ h2 span{
     background:var(--accent-light);
 
 }
+
+/* ===========================
+   LAYOUT POLISH
+   Section spacing now scales with the screen: roomy on desktop,
+   tight on phones (it used to be a fixed 8rem top and bottom).
+=========================== */
+
+.featured-project,
+.about,
+.projects,
+.roadmap{
+
+    padding:clamp(3rem,6vw,5rem) 0;
+
+}
+
+.projects-header,
+.roadmap-header{
+
+    margin-bottom:clamp(2.5rem,5vw,4.5rem);
+
+}

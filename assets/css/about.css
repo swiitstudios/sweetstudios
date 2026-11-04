@@ -1,271 +1,161 @@
 /* ==========================================
    ABOUT
+   (class names now match components/about.html)
 ========================================== */
 
 .about{
-
     padding:8rem 0;
-
     position:relative;
-
 }
 
 .about-container{
-
     width:min(var(--container-width),92%);
-
     margin:auto;
-
-    display:grid;
-
-    grid-template-columns:1fr 1fr;
-
-    gap:5rem;
-
-    align-items:center;
-
-}
-
-/* ==========================================
-   CONTENT
-========================================== */
-
-.about-content{
-
     display:flex;
-
     flex-direction:column;
-
-    gap:1.8rem;
-
+    gap:clamp(3.5rem,7vw,6rem);
 }
 
-.about-content h2{
+/* ---------- header ---------- */
 
-    max-width:650px;
-
+.about-header{
+    max-width:760px;
+    margin:0 auto;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:1.2rem;
 }
 
-.about-content p{
+/* ---------- three pillars ---------- */
 
+.about-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1.5rem;
+}
+
+.about-card{
+    padding:2rem;
+    border-radius:var(--radius-medium);
+    background:rgba(255,255,255,.04);
+    border:1px solid var(--border);
+    transition:var(--transition);
+}
+
+.about-card:hover{
+    transform:translateY(-8px);
+    border-color:var(--accent);
+    background:rgba(255,255,255,.06);
+}
+
+.card-number{
+    color:var(--accent);
+    font-size:.95rem;
+    font-weight:700;
+    letter-spacing:.12em;
+    margin-bottom:1.2rem;
+}
+
+.about-card h3{
+    font-size:1.4rem;
+    margin-bottom:.8rem;
+}
+
+.about-card p{
+    margin:0;
+    line-height:1.7;
+}
+
+/* ---------- story ---------- */
+
+.about-story{
+    display:grid;
+    grid-template-columns:1fr 1.1fr;
+    gap:clamp(2rem,6vw,5rem);
+    align-items:start;
+    padding:clamp(1.8rem,4vw,3.5rem);
+    border-radius:var(--radius-large);
+    background:rgba(255,255,255,.03);
+    border:1px solid var(--border);
+}
+
+.story-left{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:1.2rem;
+}
+
+.story-left h2{
+    font-size:clamp(2rem,3.6vw,3.2rem);
+    line-height:1.1;
+}
+
+.story-right{
+    display:flex;
+    flex-direction:column;
+    gap:1.2rem;
+}
+
+.story-right p{
+    margin:0;
     font-size:1.05rem;
-
-    color:var(--text-secondary);
-
 }
 
-/* ==========================================
-   VALUES
-========================================== */
+/* ---------- values ---------- */
 
 .about-values{
-
     display:grid;
-
-    gap:1.3rem;
-
-    margin-top:1rem;
-
+    grid-template-columns:repeat(4,1fr);
+    gap:2rem;
 }
 
-.value-card{
-
-    display:flex;
-
-    gap:1rem;
-
-    align-items:flex-start;
-
-    padding:1.3rem;
-
-    background:rgba(255,255,255,.04);
-
-    border:1px solid var(--border);
-
-    border-radius:20px;
-
+.value{
+    padding-top:1.4rem;
+    border-top:2px solid var(--border-light);
     transition:var(--transition);
-
 }
 
-.value-card:hover{
-
-    transform:translateY(-6px);
-
-    border-color:var(--accent);
-
-    background:rgba(255,255,255,.06);
-
+.value:hover{
+    border-top-color:var(--accent);
 }
 
-.value-icon{
-
-    width:54px;
-
-    height:54px;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    border-radius:16px;
-
-    background:rgba(255,45,111,.12);
-
-    color:var(--accent);
-
-    font-size:1.4rem;
-
-    flex-shrink:0;
-
-}
-
-.value-text{
-
-    display:flex;
-
-    flex-direction:column;
-
-    gap:.5rem;
-
-}
-
-.value-text h3{
-
-    color:var(--text-primary);
-
+.value h3{
     font-size:1.15rem;
-
+    margin-bottom:.5rem;
 }
 
-.value-text p{
-
+.value p{
+    margin:0;
     color:var(--text-muted);
-
-    line-height:1.7;
-
+    line-height:1.6;
 }
 
-/* ==========================================
-   VISUAL
-========================================== */
-
-.about-visual{
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-}
-
-.about-panel{
-
-    width:100%;
-
-    max-width:520px;
-
-    padding:2rem;
-
-    border-radius:28px;
-
-    background:rgba(255,255,255,.05);
-
-    border:1px solid var(--border);
-
-    backdrop-filter:blur(24px);
-
-    box-shadow:var(--shadow-large);
-
-}
-
-.about-panel img{
-
-    width:100%;
-
-    border-radius:18px;
-
-    margin-bottom:1.5rem;
-
-}
-
-.about-panel h3{
-
-    font-size:1.8rem;
-
-    margin-bottom:.8rem;
-
-}
-
-.about-panel p{
-
-    color:var(--text-secondary);
-
-}
-
-/* ==========================================
-   QUOTE
-========================================== */
-
-.about-quote{
-
-    margin-top:2rem;
-
-    padding:1.5rem;
-
-    border-left:4px solid var(--accent);
-
-    background:rgba(255,255,255,.03);
-
-    border-radius:0 16px 16px 0;
-
-}
-
-.about-quote p{
-
-    font-style:italic;
-
-    color:var(--text-primary);
-
-}
-
-/* ==========================================
-   RESPONSIVE
-========================================== */
+/* ---------- responsive ---------- */
 
 @media(max-width:980px){
 
-    .about-container{
-
+    .about-grid{
         grid-template-columns:1fr;
-
-        gap:3rem;
-
     }
 
-    .about-content{
+    .about-story{
+        grid-template-columns:1fr;
+    }
 
-        text-align:center;
-
-        align-items:center;
-
+    .about-values{
+        grid-template-columns:repeat(2,1fr);
+        gap:1.8rem;
     }
 
 }
 
-@media(max-width:768px){
+@media(max-width:480px){
 
-    .value-card{
-
-        flex-direction:column;
-
-        text-align:center;
-
-        align-items:center;
-
+    .about-values{
+        grid-template-columns:1fr;
     }
 
 }
