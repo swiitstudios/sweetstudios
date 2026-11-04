@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portfolio | Emmanuel Kpewu · Sweet Studios</title>
+  <meta name="description" content="Portfolio of Emmanuel Kpewu, a Level 100 Software Engineering student at GCTU building web apps with HTML, CSS, JavaScript and Supabase. Includes GCTU Resource, the Sweet Studios website, an online store and the SweetOS prototype.">
+  <meta name="author" content="Emmanuel Kpewu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sweetstudios.dev/portfolio.html">
+
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="alternate icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sweetstudios.dev/portfolio.html">
+  <meta property="og:title" content="Emmanuel Kpewu | Portfolio">
+  <meta property="og:description" content="Level 100 Software Engineering student at GCTU. I build web apps and put them online for real people to use.">
+  <meta property="og:image" content="https://sweetstudios.dev/assets/preview-image.jpg?v=2">
+  <meta property="og:site_name" content="Sweet Studios">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+
+<body class="portfolio-page">
+
+  <div id="navbar"></div>
+
+  <main>
+
+    <!-- ================= INTRO ================= -->
+    <section class="pf-hero">
+      <div class="pf-container pf-hero-grid">
+
+        <div class="pf-hero-text">
+
+          <span class="section-tag">Portfolio</span>
+
+          <h1>Hi, I'm <span>Emmanuel Kpewu.</span></h1>
+
+          <p class="pf-lead">
+            Level 100 Software Engineering student at GCTU. I build web apps
+            with HTML, CSS, JavaScript and Supabase, and I put them online
+            for real people to use.
+          </p>
+
+          <div class="pf-actions">
+            <a href="#work" class="btn btn-primary">See my work ↓</a>
+            <a href="https://github.com/swiitstudios" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+          </div>
+
+        </div>
+
+        <aside class="pf-facts" aria-label="At a glance">
+
+          <h2>At a glance</h2>
+
+          <dl>
+            <div>
+              <dt>Studying</dt>
+              <dd>Software Engineering · Level 100, GCTU</dd>
+            </div>
+            <div>
+              <dt>Building as</dt>
+              <dd>Sweet Studios</dd>
+            </div>
+            <div>
+              <dt>Live projects</dt>
+              <dd>2, used by real students</dd>
+            </div>
+            <div>
+              <dt>Main tools</dt>
+              <dd>HTML · CSS · JavaScript · Supabase</dd>
+            </div>
+          </dl>
+
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="pf-section" id="work">
+      <div class="pf-container">
+
+        <div class="pf-heading">
+          <span class="section-tag">Selected work</span>
+          <h2>Things I've <span>built.</span></h2>
+        </div>
+
+        <!-- Featured: GCTU Resource -->
+        <article class="pf-feature">
+
+          <a class="pf-feature-shot" href="https://gcturesource.com" target="_blank" rel="noopener noreferrer" aria-label="Open GCTU Resource">
+            <img src="assets/portfolio/gcturesource.jpg" alt="GCTU Resource website showing department cards and a list of PDF slides" loading="lazy">
+          </a>
+
+          <div class="pf-feature-body">
+
+            <span class="pf-status live"><i></i> Live</span>
+
+            <h3>GCTU Resource</h3>
+
+            <p>
+              A free site where GCTU students find lecture slides and past
+              questions in one place, searchable by course code and
+              filterable by department. I built it because chasing slides
+              through WhatsApp groups wastes everyone's time.
+            </p>
+
+            <ul class="pf-points">
+              <li>Free to view and download, no account needed</li>
+              <li>Google sign-in to upload, with a one-time student profile</li>
+              <li>Every upload waits in an admin review queue before it appears</li>
+              <li>25MB PDF limit, 10 uploads per day and a download counter kept in the database</li>
+            </ul>
+
+            <div class="pf-stats">
+              <div><strong>17</strong><span>resources live</span></div>
+              <div><strong>100%</strong><span>free to use</span></div>
+              <div><strong>Admin</strong><span>reviewed uploads</span></div>
+            </div>
+
+            <div class="pf-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span><span>Postgres</span><span>Google OAuth</span>
+            </div>
+
+            <div class="pf-links">
+              <a href="https://gcturesource.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit site →</a>
+              <a href="https://github.com/swiitstudios/gcturesource" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View code</a>
+            </div>
+
+          </div>
+
+        </article>
+
+        <!-- The rest -->
+        <div class="pf-grid">
+
+          <article class="pf-card">
+
+            <a class="pf-card-shot" href="https://sweetstudios.dev" aria-label="Open the Sweet Studios website">
+              <img src="assets/portfolio/sweetstudios.jpg" alt="Sweet Studios website hero section" loading="lazy">
+            </a>
+
+            <div class="pf-card-body">
+              <span class="pf-status live"><i></i> Live</span>
+              <h3>Sweet Studios website</h3>
+              <p>
+                My studio's home on the web: a responsive single page built
+                from separate components, with animated sections and a
+                project showcase.
+              </p>
+              <div class="pf-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="pf-links">
+                <a href="https://sweetstudios.dev" class="pf-link">Visit →</a>
+                <a href="https://github.com/swiitstudios/sweetstudios" target="_blank" rel="noopener noreferrer" class="pf-link">Code</a>
+              </div>
+            </div>
+
+          </article>
+
+          <article class="pf-card">
+
+            <div class="pf-card-shot">
+              <img src="assets/portfolio/store.jpg" alt="Online store product grid with prices on each product" loading="lazy">
+            </div>
+
+            <div class="pf-card-body">
+              <span class="pf-status early"><i></i> Early build</span>
+              <h3>Online gadget store</h3>
+              <p>
+                A product catalogue with a cart (add, remove, change
+                quantities) and Paystack checkout in test mode that ends in
+                an order summary.
+              </p>
+              <div class="pf-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Paystack</span></div>
+              <div class="pf-links">
+                <a href="https://swiitstudios.github.io/ecommercewebsite/" target="_blank" rel="noopener noreferrer" class="pf-link">Code →</a>
+              </div>
+            </div>
+
+          </article>
+
+          <article class="pf-card">
+
+            <div class="pf-card-shot pf-os-mock" aria-hidden="true">
+              <div class="pf-os-window">
+                <div class="pf-os-bar"><i></i><i></i><i></i></div>
+                <div class="pf-os-body">
+                  <b></b><b></b><b class="hot"></b><b class="wide"></b>
+                </div>
+              </div>
+            </div>
+
+            <div class="pf-card-body">
+              <span class="pf-status paused"><i></i> Prototype · on hold</span>
+              <h3>SweetOS</h3>
+              <p>
+                An experiment in building a desktop-style operating system
+                interface in the browser. On hold while I focus on my
+                degree.
+              </p>
+              <div class="pf-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="pf-links">
+                <a href="https://github.com/swiitstudios/SweetOSprototype" target="_blank" rel="noopener noreferrer" class="pf-link">Code →</a>
+              </div>
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="pf-section pf-skills">
+      <div class="pf-container">
+
+        <div class="pf-heading">
+          <span class="section-tag">Toolbox</span>
+          <h2>What I <span>work with.</span></h2>
+        </div>
+
+        <div class="pf-skill-grid">
+
+          <div class="pf-skill-card">
+            <h3>Building with</h3>
+            <div class="pf-tags big">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span><span>Paystack</span><span>Git &amp; GitHub Pages</span>
+            </div>
+          </div>
+
+          <div class="pf-skill-card">
+            <h3>Learning now</h3>
+            <div class="pf-tags big">
+              <span>Python</span><span>Software engineering at GCTU</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="pf-section" id="contact">
+      <div class="pf-container">
+
+        <div class="pf-contact">
+          <h2>Let's <span>talk.</span></h2>
+          <p>
+            Got feedback on something I built, an idea, or a project to work
+            on together? Reach out.
+          </p>
+          <div class="pf-actions center">
+            <a href="https://github.com/swiitstudios" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+            <a href="https://x.com/swiitstudios" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">X</a>
+            <a href="https://linkedin.com/in/swiitstudios" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="assets/js/loader.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/portfolio.js"></script>
+
+</body>
+
+</html>

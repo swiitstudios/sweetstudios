@@ -123,6 +123,12 @@
     background:var(--warning);
 }
 
+.project-status.paused .status-dot{
+    background:var(--text-muted);
+    box-shadow:none;
+    animation:none;
+}
+
 .project-status.future .status-dot{
     background:var(--text-muted);
     animation:none;

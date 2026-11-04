@@ -328,6 +328,16 @@
 
 }
 
+.status-dot.idle{
+
+    background:var(--text-muted);
+
+    box-shadow:none;
+
+    animation:none;
+
+}
+
 /* ==========================================
    SCROLL
 ========================================== */
