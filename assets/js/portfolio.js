@@ -35,13 +35,11 @@ document.addEventListener("DOMContentLoaded", function(){
             pointAnchorsHome("navbar");
 
             // mark the current page in the menu
-            const current = document.querySelector(
-                ".nav-links a[href='portfolio.html']"
-            );
-
-            if(current){
-                current.setAttribute("aria-current", "page");
-            }
+            document.querySelectorAll(
+                "#navbar a[href='portfolio.html']"
+            ).forEach(function(link){
+                link.setAttribute("aria-current", "page");
+            });
 
             setupNavigation();
 
