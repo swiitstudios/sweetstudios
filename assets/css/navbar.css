@@ -200,32 +200,6 @@
 
 }
 
-.menu-button{
-
-    display:none;
-
-    width:46px;
-
-    height:46px;
-
-    border-radius:50%;
-
-    background:rgba(255,255,255,.05);
-
-    color:var(--text-primary);
-
-    border:1px solid var(--border);
-
-    transition:var(--transition);
-
-}
-
-.menu-button:hover{
-
-    background:var(--accent);
-
-}
-
 /* ==========================================
    SCROLLED STATE
 ========================================== */
@@ -245,58 +219,70 @@
 }
 
 /* ==========================================
-   MOBILE
+   BOTTOM NAVIGATION  (mobile only)
+   Replaces the hamburger menu: a floating pill of icon
+   links with a round Portfolio button beside it.
 ========================================== */
+
+.bottom-nav{
+
+    display:none;
+
+}
 
 @media(max-width:900px){
 
+    /* top bar: just the logo and the social icons */
+
     .nav-links{
+
+        display:none;
+
+    }
+
+    .nav-container{
+
+        padding:.7rem 1rem;
+
+    }
+
+    .nav-actions{
+
+        gap:.6rem;
+
+    }
+
+    .nav-actions a{
+
+        width:40px;
+
+        height:40px;
+
+    }
+
+    @media(max-width:359px){
+
+        .logo-text{
+
+            display:none;
+
+        }
+
+    }
+
+    /* the bar */
+
+    .bottom-nav{
 
         position:fixed;
 
-        top:92px;
+        left:0;
 
-        left:50%;
+        right:0;
 
-        transform:translateX(-50%) translateY(-20px);
+        bottom:max(14px,env(safe-area-inset-bottom));
 
-        width:min(92%,420px);
-
-        display:flex;
-
-        flex-direction:column;
-
-        gap:1.5rem;
-
-        padding:2rem;
-
-        background:rgba(9,9,11,.95);
-
-        border:1px solid var(--border);
-
-        border-radius:var(--radius-large);
-
-        backdrop-filter:blur(24px);
-
-        opacity:0;
-
-        pointer-events:none;
-
-        transition:var(--transition);
-
-    }
-
-    .nav-links.active{
-
-        opacity:1;
-
-        transform:translateX(-50%) translateY(0);
-
-        pointer-events:auto;
-
-    }
-
-    .menu-button{
+        z-index:1000;
 
         display:flex;
 
@@ -304,19 +290,174 @@
 
         justify-content:center;
 
+        gap:12px;
+
+        width:min(100% - 28px,520px);
+
+        margin:0 auto;
+
+    }
+
+    .bottom-pill{
+
+        flex:1;
+
+        min-width:0;
+
+        display:flex;
+
+        align-items:center;
+
+        gap:2px;
+
+        padding:8px;
+
+        border-radius:999px;
+
+        background:rgba(18,18,22,.82);
+
+        border:1px solid var(--border);
+
+        box-shadow:0 12px 40px rgba(0,0,0,.55);
+
+        backdrop-filter:blur(22px);
+
+        -webkit-backdrop-filter:blur(22px);
+
+    }
+
+    .bottom-pill a{
+
+        flex:1;
+
+        min-width:0;
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        justify-content:center;
+
+        gap:3px;
+
+        padding:8px 2px;
+
+        border-radius:999px;
+
+        color:var(--text-muted);
+
+        font-size:.64rem;
+
+        font-weight:600;
+
+        letter-spacing:.01em;
+
+        -webkit-tap-highlight-color:transparent;
+
+        transition:var(--transition);
+
+    }
+
+    .bottom-pill svg,
+    .bottom-action svg{
+
+        width:22px;
+
+        height:22px;
+
+        fill:none;
+
+        stroke:currentColor;
+
+        stroke-width:1.8;
+
+        stroke-linecap:round;
+
+        stroke-linejoin:round;
+
+        flex-shrink:0;
+
+    }
+
+    .bottom-pill a.active{
+
+        background:rgba(255,45,111,.16);
+
+        color:var(--accent);
+
+    }
+
+    .bottom-pill a:active{
+
+        transform:scale(.94);
+
+    }
+
+    .bottom-action{
+
+        flex-shrink:0;
+
+        width:62px;
+
+        height:62px;
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:center;
+
+        border-radius:50%;
+
+        background:var(--accent);
+
+        color:#fff;
+
+        box-shadow:0 10px 30px rgba(255,45,111,.45);
+
+        -webkit-tap-highlight-color:transparent;
+
+        transition:var(--transition);
+
+    }
+
+    .bottom-action svg{
+
+        width:26px;
+
+        height:26px;
+
+    }
+
+    .bottom-action:active{
+
+        transform:scale(.94);
+
+    }
+
+    /* current page: the round button gets a ring */
+
+    .bottom-action[aria-current="page"]{
+
+        box-shadow:0 0 0 4px rgba(255,45,111,.25),0 10px 30px rgba(255,45,111,.45);
+
+    }
+
+    /* keep the end of every page clear of the bar */
+
+    body{
+
+        padding-bottom:calc(96px + env(safe-area-inset-bottom));
+
     }
 
 }
 
-@media(max-width:768px){
+@media(max-width:359px){
 
-    .logo-text{
-
-        display:none;
-
-    }
-
-    .nav-actions a{
+    .bottom-pill a span{
 
         display:none;
 
