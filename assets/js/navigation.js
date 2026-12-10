@@ -69,7 +69,7 @@ function setupNavigation(){
 function setupBottomNav(){
 
     const links = document.querySelectorAll(
-        ".bottom-pill a[data-section]"
+        ".bottom-nav a[data-section]"
     );
 
     // only the home page has these sections
