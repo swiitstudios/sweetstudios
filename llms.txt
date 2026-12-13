@@ -13,10 +13,10 @@
 
 ## Core Products & Infrastructure
 
-### SweetOS
-* **Description:** The flagship software system ecosystem engineered by Sweet Studios.
-* **Mockup Repository:** hosted at `https://github.com/sweetos-mockup`
-* **Architecture:** Custom web-view layout frameworks utilizing native frontend files, modular architecture layout components, and custom UI script interactions.
+### GCTU Resource
+* **Description:** A free library of lecture slides for GCTU students, organised by department. Live at `https://gcturesource.com`.
+* **Repository:** `https://github.com/swiitstudios/gcturesource`
+* **Architecture:** Static HTML, CSS and JavaScript front end with Supabase for PDF storage, sign-in and an admin upload page.
 
 ## Technical Services
 * Custom web platform engineering and enterprise application systems.
