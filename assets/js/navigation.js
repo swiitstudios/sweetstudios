@@ -54,6 +54,7 @@ function setupNavigation(){
 
 
     setupBottomNav();
+    setupNavbarBackground();
 
 
 }
@@ -135,5 +136,25 @@ function setupBottomNav(){
     // sections finish loading a moment after the navbar does
     setTimeout(update, 600);
     setTimeout(update, 1800);
+
+}
+
+
+// Navbar background only appears once the page is scrolled away from the very top
+function setupNavbarBackground(){
+
+    const navbar = document.querySelector(".navbar");
+
+    if(!navbar || navbar.dataset.bgBound) return;
+
+    navbar.dataset.bgBound = "1";
+
+    const update = function(){
+        navbar.classList.toggle("scrolled", window.scrollY > 0);
+    };
+
+    window.addEventListener("scroll", update, { passive:true });
+
+    update();
 
 }

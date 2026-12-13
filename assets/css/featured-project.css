@@ -16,7 +16,7 @@
 
     display:grid;
 
-    grid-template-columns:1.1fr .9fr;
+    grid-template-columns:minmax(0,760px);
 
     align-items:center;
 
