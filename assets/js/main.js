@@ -16,7 +16,8 @@ function(){
 
     loadComponent(
         "hero",
-        "components/hero.html"
+        "components/hero.html",
+        setupHeroScene
     );
 
 
